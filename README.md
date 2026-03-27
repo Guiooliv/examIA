@@ -67,6 +67,7 @@ GOOGLE_API_KEY=sua_api_key_aqui
 GEMINI_MODEL=gemini-2.5-flash-lite
 GEMINI_MODELOS_FALLBACK=gemini-2.5-flash,gemini-3-flash-preview
 ```
+Pegue sua chave API aqui: https://aistudio.google.com/app/api-keys
 
 ### 4. Execute o servidor
 ```bash
