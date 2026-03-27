@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamIA</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Bem-vindo ao ExamIA</h1>
+        </header>
+
+        <main class="main-content">
+            <div class="layout-container">
+
+                <div class="input-panel">
+                    <div class="opcao-card">
+                        <label for="op1">OPÇÃO 1 - COLAR O TEXTO</label>
+                        <textarea id="op1" placeholder="Cole aqui o texto do seu exame..."></textarea>
+                    </div>
+
+                    <div class="opcao-card">
+                        <label for="files">OPÇÃO 2 - Selecione arquivos</label>
+                        <input type="file" id="files" name="file" accept="image/*,.pdf">
+                    </div>
+
+                    <div class="button-container">
+                        <button id="submit">Interpretar exame</button>
+                    </div>
+
+                    <div class="status-container opcao-card">
+                        <h3 class="card-title">STATUS</h3>
+                        <div id="status">Aguardando...</div>
+                    </div>
+                </div>
+
+                <div class="result-panel">
+                    <div class="resultado-container">
+                        <label>RESULTADO DO EXAME:</label>
+                        <div id="resultado"></div>
+                    </div>
+                </div>
+
+            </div> </main>
+
+        <footer style="text-align: center; padding: 20px; color: gray; font-size: 0.8rem; border-top: 1px solid #3F3F46; margin-top: auto;">
+            &copy; 2026 ExamIA - Uso Informativo
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
