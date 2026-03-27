@@ -49,7 +49,7 @@ Aplicação web simples que utiliza Inteligência Artificial (Google Gemini) par
 
 ### 1. Clone e acesse o projeto
 ```bash
-git clone [https://github.com/Guiooliv/examIA.git](https://github.com/Guiooliv/examIA.git)
+git clone https://github.com/Guiooliv/examIA.git
 cd examia/backend
 ```
 
@@ -78,10 +78,6 @@ Acesse no navegador: **http://localhost:5000**
 1. Cole o texto do exame ou faça upload de uma imagem/PDF.
 2. Clique em "Interpretar exame".
 3. Aguarde a análise e leia o resultado.
-
-```
-Com esse arquivo salvo, você está pronto para fazer aqueles commits de documentação (`docs: adiciona README...`) e finalizar! 
-```
 
 ## 📚 Objetivo do projeto
 
